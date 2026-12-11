@@ -1,0 +1,4 @@
+# Faux positifs : chaînes base64 du WebAssembly de sql.js embarqué dans Rackoon.html (window.__WASM, en-tête « AGFzbQ » = \0asm).
+# False positives: base64 of the sql.js WebAssembly binary embedded in Rackoon.html (not credentials).
+3f6366c9fde1e19f4acc43c61229328bc19dc831:Rackoon.html:aws-access-token:417
+Rackoon.html:aws-access-token:420

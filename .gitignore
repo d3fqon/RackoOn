@@ -1,0 +1,5 @@
+*.bak
+*.db-journal
+rackoon_lock.json
+__pycache__/
+tools/img/
